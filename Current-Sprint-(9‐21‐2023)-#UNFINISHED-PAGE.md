@@ -1,4 +1,8 @@
 # UNFINISHED NEEDS ADDITIONAL FORMATTING
+
+[Google Docs File](https://docs.google.com/document/d/1B_DpcfxgzrCpSn5wRaGhlpcR61V9ZCCQ8H3kQObDOSo/edit)
+
+
 Level generator
 Platform placement
 Requirements
