@@ -1,4 +1,5 @@
 Project Proposal: Procedurally Generated Infinite Runner
+
 Members: Marco Guillen  marco.guillen01@utrgv.edu, Francisco Salazar francisco.salazar03@utrgv.edu, Jonathan Arguijo Jonathan.arguijo01@utrgv.edu, and Victor Vega victor.vega02@utrgv.edu
 
 Background:
