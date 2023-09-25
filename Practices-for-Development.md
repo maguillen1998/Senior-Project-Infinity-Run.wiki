@@ -3,6 +3,7 @@
 2. Branches should be self contained, Ideally with all changes occurring in a single folder of the project.
 3. When created new prefabs, always create a folder dedicated to that prefab to hold all relevant assets.
 4. avoid making changes to any files that are not within the scope of your branch. for example, if you are working on the Level Generator, Do not mess with any of the PC's files or the Obstacle files, etc...
+5. only make a pull request into main when the feature of the branch you are working on is complete. Main should always be Deployable
 
 
 
