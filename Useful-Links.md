@@ -1,0 +1,1 @@
+[Article on procedural infinite runner](https://www.dylanwolf.com/2016/05/09/building-a-procedurally-generated-platformer-in-unity/)
