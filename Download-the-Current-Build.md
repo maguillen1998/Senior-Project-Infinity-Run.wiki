@@ -6,6 +6,8 @@ from here, you will find the extracted "Infinity Run Build 0.1" folder.
 
 within this folder, you will find the file "Senior Project Infinity Run.exe" run this file to start the game.
 
+Collect as many coins as possible and survive for as long as you can.
+
 CONTROLS:
 
 W TO JUMP (HOLD TO JUMP HIGHER, YOU CAN DOUBLE JUMP)
