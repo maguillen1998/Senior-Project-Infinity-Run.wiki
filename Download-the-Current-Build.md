@@ -1,0 +1,7 @@
+Download the "Infinity Run Build 0.1" folder from this link: [Download Link](https://drive.google.com/drive/u/1/folders/1iE0VG6Wagy1-VEfapglPcoaa0pZWk26N)
+
+it will download as a zip file. Extract the zip file.
+
+from here, you will find the extracted "Infinity Run Build 0.1" folder.
+
+within this folder, you will find the file "Senior Project Infinity Run.exe" run this file to start the game.
