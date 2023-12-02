@@ -17,3 +17,5 @@ CONTROLS:
 W TO JUMP (HOLD TO JUMP HIGHER, YOU CAN DOUBLE JUMP)
 
 SPACEBAR TO ATTACK.
+
+Use your mouse to interact with the menus
