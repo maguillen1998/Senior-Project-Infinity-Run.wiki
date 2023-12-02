@@ -5,3 +5,9 @@ it will download as a zip file. Extract the zip file.
 from here, you will find the extracted "Infinity Run Build 0.1" folder.
 
 within this folder, you will find the file "Senior Project Infinity Run.exe" run this file to start the game.
+
+CONTROLS:
+
+W TO JUMP (HOLD TO JUMP HIGHER, YOU CAN DOUBLE JUMP)
+
+SPACEBAR TO ATTACK.
